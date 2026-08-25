@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BusinessLayerPerfume/BusinessLayerPerfume.csproj" Id="1c29595d-d2b6-431d-838a-75e36e71e998" />
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="a5824930-9d8a-4786-85b2-1c11a67bfce2" />
+  <Project Path="DataLayerPerfume/DataLayerPerfume.csproj" Id="82234b96-8693-47e6-9290-354579a67e31" />
+  <Project Path="PerfumeStore.Api/PerfumeStore.Api.csproj" />
+</Solution>
