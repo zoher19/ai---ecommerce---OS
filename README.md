@@ -1,4 +1,4 @@
-#AI Commerce OS
+# AI Commerce OS
 
 A full-stack e-commerce platform for a luxury perfume store — ASP.NET Core Web API backend, Angular frontend, and an AI-powered product description generator. Built as a portfolio project focused on production-grade backend architecture: correct handling of concurrency, historical data integrity, and clean separation of concerns.
 
