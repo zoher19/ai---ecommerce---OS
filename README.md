@@ -26,6 +26,10 @@ HOW TO ADD YOUR PHOTOS:
 |---|---|
 | ![Admin Dashboard](screenshots/dashboard.png) | ![Admin Products](screenshots/addproduct.png) |
 
+| before ai description | after ai description |
+|---|---|
+| ![Admin Dashboard](screenshots/addproduct.png) | ![Admin Products](screenshots/addproductwithai.png) |
+
 ---
 
 ## Why this project exists
